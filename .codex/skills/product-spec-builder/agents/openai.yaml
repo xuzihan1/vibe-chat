@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Spec Builder"
+  short_description: "Relentlessly grill product ideas into complete specifications"
+  default_prompt: "Use $product-spec-builder to grill me one decision at a time until every product requirement is explicit, then create or update Product-Spec.md."

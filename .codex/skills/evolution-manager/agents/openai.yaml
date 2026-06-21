@@ -1,0 +1,4 @@
+interface:
+  display_name: "Evolution Manager"
+  short_description: "Turn real failures into governed improvement proposals"
+  default_prompt: "Use $evolution-manager to cluster these signals and propose evidence-backed rule or skill changes."

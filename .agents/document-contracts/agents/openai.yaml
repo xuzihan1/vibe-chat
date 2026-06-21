@@ -1,0 +1,4 @@
+interface:
+  display_name: "Document Contracts"
+  short_description: "Define document ownership and update contracts"
+  default_prompt: "Use $document-contracts to define or check shared project document contracts."

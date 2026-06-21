@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1120" viewBox="0 0 1440 1120">
+  <defs>
+    <linearGradient id="b1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#03100F"/><stop offset="0.55" stop-color="#061514"/><stop offset="1" stop-color="#102321"/></linearGradient>
+    <radialGradient id="f1"><stop stop-color="#F1B66E" stop-opacity="0.16"/><stop offset="0.5" stop-color="#78D7C2" stop-opacity="0.08"/><stop offset="1" stop-color="#061514" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1440" height="1120" fill="url(#b1)"/><ellipse cx="720" cy="470" rx="560" ry="420" fill="url(#f1)"/>
+  <text x="64" y="62" fill="#F4F1E8" font-size="20" font-weight="700" font-family="Noto Sans SC, sans-serif" letter-spacing="2">VIBECHAT</text>
+  <text x="1376" y="59" text-anchor="end" fill="#869B94" font-size="13" font-family="Noto Sans SC, sans-serif">临时匿名会话</text>
+  <!-- dimmed entry context -->
+  <g opacity="0.24">
+    <circle cx="720" cy="232" r="66" fill="none" stroke="#78D7C2"/><circle cx="720" cy="232" r="20" fill="#F1B66E"/>
+    <text x="720" y="350" text-anchor="middle" fill="#F4F1E8" font-size="40" font-family="Noto Serif SC, serif">让这句话慢慢落下来。</text>
+    <rect x="360" y="406" width="720" height="164" rx="24" fill="#102321" stroke="#31504A"/>
+    <text x="392" y="454" fill="#F4F1E8" font-size="16" font-family="Noto Sans SC, sans-serif">最近事情很多，脑子停不下来，但又不想一个人扛着。</text>
+  </g>
+  <rect x="0" y="0" width="1440" height="1120" fill="#03100F" opacity="0.38"/>
+  <!-- focused config surface -->
+  <rect x="430" y="205" width="580" height="720" rx="28" fill="#102321" stroke="#52756D"/>
+  <circle cx="720" cy="275" r="31" fill="#78D7C2" fill-opacity="0.1" stroke="#78D7C2"/><circle cx="720" cy="275" r="10" fill="#78D7C2" fill-opacity="0.4"/>
+  <text x="720" y="345" text-anchor="middle" fill="#F4F1E8" font-size="30" font-family="Noto Serif SC, serif">先连接你的 AI</text>
+  <text x="720" y="382" text-anchor="middle" fill="#B7C5BF" font-size="15" font-family="Noto Sans SC, sans-serif">用于理解这次表达；验证成功后继续当前流程。</text>
+  <text x="478" y="440" fill="#869B94" font-size="12" font-weight="700" font-family="Noto Sans SC, sans-serif" letter-spacing="1.5">PROVIDER</text>
+  <rect x="478" y="462" width="226" height="54" rx="12" fill="#F1B66E" fill-opacity="0.14" stroke="#F1B66E"/><text x="591" y="496" text-anchor="middle" fill="#FFD69A" font-size="14" font-weight="700" font-family="Noto Sans SC, sans-serif">OpenAI</text>
+  <rect x="716" y="462" width="246" height="54" rx="12" fill="#18302D" stroke="#52756D"/><text x="839" y="496" text-anchor="middle" fill="#F4F1E8" font-size="14" font-weight="600" font-family="Noto Sans SC, sans-serif">Anthropic</text>
+  <text x="478" y="566" fill="#869B94" font-size="12" font-weight="700" font-family="Noto Sans SC, sans-serif" letter-spacing="1.5">API KEY</text>
+  <rect x="478" y="588" width="484" height="62" rx="12" fill="#18302D" stroke="#FFD69A" stroke-width="3"/>
+  <text x="504" y="626" fill="#F4F1E8" font-size="18" font-family="Noto Sans SC, sans-serif" letter-spacing="4">••••••••••••••••</text>
+  <text x="930" y="626" text-anchor="end" fill="#78D7C2" font-size="13" font-weight="700" font-family="Noto Sans SC, sans-serif">显示</text>
+  <rect x="478" y="682" width="484" height="58" rx="12" fill="#F1B66E"/><text x="720" y="718" text-anchor="middle" fill="#061514" font-size="15" font-weight="700" font-family="Noto Sans SC, sans-serif">测试并启用 AI</text>
+  <text x="720" y="782" text-anchor="middle" fill="#B7C5BF" font-size="13" font-family="Noto Sans SC, sans-serif">仅在当前标签页保留；关闭标签页后清除</text>
+  <text x="720" y="812" text-anchor="middle" fill="#869B94" font-size="12" font-family="Noto Sans SC, sans-serif">界面不会要求模型名、Base URL 或高级参数</text>
+  <text x="720" y="870" text-anchor="middle" fill="#869B94" font-size="13" font-family="Noto Sans SC, sans-serif">返回修改表达</text>
+  <text x="1376" y="1080" text-anchor="end" fill="#52756D" font-size="12" font-family="Noto Sans SC, sans-serif">UI-001 / API configuration / Desktop</text>
+</svg>

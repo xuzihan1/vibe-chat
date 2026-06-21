@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bug Fixer"
+  short_description: "Diagnose root causes and verify bug fixes"
+  default_prompt: "Use $bug-fixer to reproduce this failure, identify the root cause, fix it, and verify the regression."

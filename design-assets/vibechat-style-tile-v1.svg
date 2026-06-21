@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03100F"/>
+      <stop offset="0.56" stop-color="#061514"/>
+      <stop offset="1" stop-color="#102321"/>
+    </linearGradient>
+    <linearGradient id="tideA" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E78F78" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#F1B66E" stop-opacity="0.86"/>
+      <stop offset="1" stop-color="#F1B66E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tideB" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#78D7C2" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#78D7C2" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#78D7C2" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="pool">
+      <stop offset="0" stop-color="#F1B66E" stop-opacity="0.2"/>
+      <stop offset="0.58" stop-color="#78D7C2" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#061514" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+
+  <rect width="1440" height="1024" fill="url(#bg)"/>
+  <ellipse cx="1060" cy="210" rx="360" ry="220" fill="url(#pool)"/>
+  <path d="M670 15 C830 100 870 250 1065 300 C1210 338 1325 294 1440 225" fill="none" stroke="url(#tideB)" stroke-width="74" opacity="0.16"/>
+  <path d="M1440 650 C1260 560 1180 605 1030 730 C910 830 790 840 660 760" fill="none" stroke="url(#tideA)" stroke-width="96" opacity="0.12"/>
+
+  <text x="72" y="92" fill="#F4F1E8" font-size="18" font-family="Noto Sans SC, sans-serif" letter-spacing="4">VIBECHAT / STYLE TILE 01</text>
+  <text x="72" y="168" fill="#F4F1E8" font-size="52" font-weight="500" font-family="Noto Serif SC, serif">让情绪被听见，</text>
+  <text x="72" y="232" fill="#F4F1E8" font-size="52" font-weight="500" font-family="Noto Serif SC, serif">让相遇慢慢发生。</text>
+  <text x="74" y="278" fill="#B7C5BF" font-size="17" font-family="Noto Sans SC, sans-serif">现代宋体负责诗性场景，人文无衬线负责所有行动与解释。</text>
+
+  <g transform="translate(72 338)">
+    <text x="0" y="0" fill="#869B94" font-size="13" font-weight="600" font-family="Noto Sans SC, sans-serif" letter-spacing="2">COLOR SYSTEM</text>
+    <g transform="translate(0 28)">
+      <rect width="126" height="92" rx="18" fill="#061514" stroke="#31504A"/>
+      <text x="14" y="68" fill="#F4F1E8" font-size="12" font-family="Noto Sans SC, sans-serif">Canvas</text>
+      <text x="14" y="84" fill="#869B94" font-size="11" font-family="Noto Sans SC, sans-serif">#061514</text>
+    </g>
+    <g transform="translate(140 28)">
+      <rect width="126" height="92" rx="18" fill="#18302D" stroke="#31504A"/>
+      <text x="14" y="68" fill="#F4F1E8" font-size="12" font-family="Noto Sans SC, sans-serif">Elevated</text>
+      <text x="14" y="84" fill="#B7C5BF" font-size="11" font-family="Noto Sans SC, sans-serif">#18302D</text>
+    </g>
+    <g transform="translate(280 28)">
+      <rect width="126" height="92" rx="18" fill="#F1B66E"/>
+      <text x="14" y="68" fill="#061514" font-size="12" font-weight="600" font-family="Noto Sans SC, sans-serif">Amber</text>
+      <text x="14" y="84" fill="#31504A" font-size="11" font-family="Noto Sans SC, sans-serif">#F1B66E</text>
+    </g>
+    <g transform="translate(420 28)">
+      <rect width="126" height="92" rx="18" fill="#78D7C2"/>
+      <text x="14" y="68" fill="#061514" font-size="12" font-weight="600" font-family="Noto Sans SC, sans-serif">Resonance</text>
+      <text x="14" y="84" fill="#31504A" font-size="11" font-family="Noto Sans SC, sans-serif">#78D7C2</text>
+    </g>
+    <g transform="translate(560 28)">
+      <rect width="126" height="92" rx="18" fill="#E78F78"/>
+      <text x="14" y="68" fill="#061514" font-size="12" font-weight="600" font-family="Noto Sans SC, sans-serif">Coral</text>
+      <text x="14" y="84" fill="#31504A" font-size="11" font-family="Noto Sans SC, sans-serif">#E78F78</text>
+    </g>
+  </g>
+
+  <g transform="translate(72 520)">
+    <text x="0" y="0" fill="#869B94" font-size="13" font-weight="600" font-family="Noto Sans SC, sans-serif" letter-spacing="2">TYPE &amp; VOICE</text>
+    <text x="0" y="55" fill="#F4F1E8" font-size="34" font-family="Noto Serif SC, serif">这里没有标准答案。</text>
+    <text x="0" y="92" fill="#B7C5BF" font-size="16" font-family="Noto Sans SC, sans-serif">说说此刻发生了什么，我们会先理解，再寻找适合的交流。</text>
+    <text x="0" y="126" fill="#78D7C2" font-size="14" font-weight="600" font-family="Noto Sans SC, sans-serif">正在分析你的表达</text>
+    <text x="188" y="126" fill="#869B94" font-size="14" font-family="Noto Sans SC, sans-serif">不是诊断，也不会展示给匹配对象</text>
+  </g>
+
+  <g transform="translate(790 350)">
+    <rect width="568" height="500" rx="28" fill="#102321" stroke="#31504A"/>
+    <ellipse cx="284" cy="134" rx="160" ry="105" fill="url(#pool)"/>
+    <path d="M95 140 C170 70 224 96 285 142" fill="none" stroke="url(#tideA)" stroke-width="5" filter="url(#glow)"/>
+    <path d="M473 138 C398 73 344 96 285 142" fill="none" stroke="url(#tideB)" stroke-width="5" filter="url(#glow)"/>
+    <circle cx="284" cy="143" r="34" fill="none" stroke="#F1B66E" stroke-opacity="0.55"/>
+    <circle cx="284" cy="143" r="15" fill="#F1B66E" fill-opacity="0.28" stroke="#FFD69A"/>
+
+    <text x="40" y="230" fill="#869B94" font-size="12" font-weight="600" font-family="Noto Sans SC, sans-serif" letter-spacing="2">INTERACTION SAMPLE</text>
+    <text x="40" y="273" fill="#F4F1E8" font-size="25" font-family="Noto Serif SC, serif">此刻，你更想怎样相遇？</text>
+    <text x="40" y="308" fill="#B7C5BF" font-size="15" font-family="Noto Sans SC, sans-serif">选择后，我们只会在对应方式中寻找连接。</text>
+
+    <rect x="40" y="346" width="236" height="54" rx="12" fill="#F1B66E"/>
+    <text x="158" y="380" text-anchor="middle" fill="#061514" font-size="15" font-weight="700" font-family="Noto Sans SC, sans-serif">匹配单人</text>
+    <rect x="292" y="346" width="236" height="54" rx="12" fill="#18302D" stroke="#52756D"/>
+    <text x="410" y="380" text-anchor="middle" fill="#F4F1E8" font-size="15" font-weight="600" font-family="Noto Sans SC, sans-serif">匹配聊天室</text>
+
+    <rect x="40" y="420" width="488" height="48" rx="12" fill="#18302D" stroke="#F09A8F"/>
+    <circle cx="64" cy="444" r="7" fill="#F09A8F"/>
+    <text x="84" y="441" fill="#F4F1E8" font-size="13" font-weight="600" font-family="Noto Sans SC, sans-serif">连接测试未通过</text>
+    <text x="84" y="459" fill="#B7C5BF" font-size="12" font-family="Noto Sans SC, sans-serif">检查 API Key 后重试</text>
+    <text x="478" y="450" text-anchor="middle" fill="#F1B66E" font-size="13" font-weight="700" font-family="Noto Sans SC, sans-serif">重新测试</text>
+  </g>
+
+  <g transform="translate(72 758)">
+    <text x="0" y="0" fill="#869B94" font-size="13" font-weight="600" font-family="Noto Sans SC, sans-serif" letter-spacing="2">SHAPE / MATERIAL / MOTION</text>
+    <rect x="0" y="30" width="192" height="80" rx="12" fill="#102321" stroke="#52756D"/>
+    <rect x="208" y="30" width="192" height="80" rx="20" fill="#18302D" stroke="#31504A"/>
+    <rect x="416" y="30" width="192" height="80" rx="28" fill="#24312E" stroke="#31504A"/>
+    <text x="18" y="78" fill="#B7C5BF" font-size="13" font-family="Noto Sans SC, sans-serif">Control / 12</text>
+    <text x="226" y="78" fill="#B7C5BF" font-size="13" font-family="Noto Sans SC, sans-serif">Surface / 20</text>
+    <text x="434" y="78" fill="#B7C5BF" font-size="13" font-family="Noto Sans SC, sans-serif">Feature / 28</text>
+    <text x="0" y="148" fill="#B7C5BF" font-size="14" font-family="Noto Sans SC, sans-serif">4px spacing unit · matte readable surfaces · 140ms feedback · 280ms transition · 18s ambient tide</text>
+    <text x="0" y="178" fill="#869B94" font-size="13" font-family="Noto Sans SC, sans-serif">Reduced motion: remove drift, parallax and trajectories; retain short opacity and static state changes.</text>
+  </g>
+
+  <text x="1360" y="968" text-anchor="end" fill="#52756D" font-size="12" font-family="Noto Sans SC, sans-serif">Design variance 7 · Motion 7 · Density 3</text>
+</svg>

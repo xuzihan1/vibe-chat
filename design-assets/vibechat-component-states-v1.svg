@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1080" viewBox="0 0 1440 1080">
+  <defs>
+    <linearGradient id="csBg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#03100F"/><stop offset="0.55" stop-color="#061514"/><stop offset="1" stop-color="#102321"/></linearGradient>
+    <radialGradient id="csField"><stop offset="0" stop-color="#78D7C2" stop-opacity="0.12"/><stop offset="1" stop-color="#061514" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1440" height="1080" fill="url(#csBg)"/>
+  <ellipse cx="720" cy="400" rx="620" ry="390" fill="url(#csField)"/>
+  <text x="64" y="64" fill="#F4F1E8" font-size="20" font-weight="700" font-family="Noto Sans SC, sans-serif" letter-spacing="2">VIBECHAT / COMPONENTS &amp; STATES 01</text>
+  <text x="64" y="108" fill="#869B94" font-size="14" font-family="Noto Sans SC, sans-serif">Material 3 behavior · Emotional Tides appearance · inline pause and recovery</text>
+
+  <!-- Buttons -->
+  <g transform="translate(64 160)">
+    <text x="0" y="0" fill="#78D7C2" font-size="12" font-weight="700" font-family="Noto Sans SC, sans-serif" letter-spacing="2">ACTION BUTTON</text>
+    <rect x="0" y="26" width="200" height="54" rx="12" fill="#F1B66E"/><text x="100" y="60" text-anchor="middle" fill="#061514" font-size="14" font-weight="700" font-family="Noto Sans SC, sans-serif">立即匹配单人</text>
+    <text x="0" y="101" fill="#869B94" font-size="11" font-family="Noto Sans SC, sans-serif">PRIMARY / DEFAULT</text>
+    <rect x="216" y="26" width="200" height="54" rx="12" fill="#18302D" stroke="#52756D"/><text x="316" y="60" text-anchor="middle" fill="#F4F1E8" font-size="14" font-weight="600" font-family="Noto Sans SC, sans-serif">让 AI 再了解我</text>
+    <text x="216" y="101" fill="#869B94" font-size="11" font-family="Noto Sans SC, sans-serif">SECONDARY / DEFAULT</text>
+    <rect x="432" y="26" width="200" height="54" rx="12" fill="#18302D" stroke="#FFD69A" stroke-width="3"/><text x="532" y="60" text-anchor="middle" fill="#F4F1E8" font-size="14" font-weight="600" font-family="Noto Sans SC, sans-serif">继续等待</text>
+    <text x="432" y="101" fill="#869B94" font-size="11" font-family="Noto Sans SC, sans-serif">FOCUS / 3PX RING</text>
+    <rect x="648" y="26" width="200" height="54" rx="12" fill="#102321" stroke="#31504A" opacity="0.62"/><text x="748" y="60" text-anchor="middle" fill="#869B94" font-size="14" font-weight="600" font-family="Noto Sans SC, sans-serif">开始匹配</text>
+    <text x="648" y="101" fill="#869B94" font-size="11" font-family="Noto Sans SC, sans-serif">DISABLED / REASON NEARBY</text>
+    <rect x="864" y="26" width="200" height="54" rx="12" fill="#18302D" stroke="#52756D"/><circle cx="916" cy="53" r="8" fill="none" stroke="#78D7C2" stroke-width="2" stroke-dasharray="7 5"/><text x="982" y="60" text-anchor="middle" fill="#F4F1E8" font-size="14" font-weight="600" font-family="Noto Sans SC, sans-serif">正在分析</text>
+    <text x="864" y="101" fill="#869B94" font-size="11" font-family="Noto Sans SC, sans-serif">LOADING / NAMED STATUS</text>
+  </g>
+
+  <!-- Inputs -->
+  <g transform="translate(64 310)">
+    <text x="0" y="0" fill="#78D7C2" font-size="12" font-weight="700" font-family="Noto Sans SC, sans-serif" letter-spacing="2">EMOTION INPUT</text>
+    <rect x="0" y="26" width="628" height="132" rx="20" fill="#102321" stroke="#31504A"/>
+    <text x="24" y="58" fill="#869B94" font-size="12" font-family="Noto Sans SC, sans-serif">此刻发生了什么？</text>
+    <text x="24" y="94" fill="#F4F1E8" font-size="16" font-family="Noto Sans SC, sans-serif">最近事情很多，脑子停不下来，但又不想一个人扛着。</text>
+    <text x="604" y="137" text-anchor="end" fill="#869B94" font-size="12" font-family="Noto Sans SC, sans-serif">27 / 500</text>
+    <rect x="648" y="26" width="628" height="132" rx="20" fill="#102321" stroke="#FFD69A" stroke-width="3"/>
+    <text x="672" y="58" fill="#FFD69A" font-size="12" font-weight="700" font-family="Noto Sans SC, sans-serif">当前输入</text>
+    <text x="672" y="94" fill="#F4F1E8" font-size="16" font-family="Noto Sans SC, sans-serif">我想先找一个人聊聊。</text>
+    <text x="1252" y="137" text-anchor="end" fill="#869B94" font-size="12" font-family="Noto Sans SC, sans-serif">11 / 500</text>
+    <text x="0" y="182" fill="#869B94" font-size="11" font-family="Noto Sans SC, sans-serif">FILLED</text>
+    <text x="648" y="182" fill="#869B94" font-size="11" font-family="Noto Sans SC, sans-serif">FOCUS</text>
+  </g>
+
+  <!-- Tags and identities -->
+  <g transform="translate(64 550)">
+    <text x="0" y="0" fill="#78D7C2" font-size="12" font-weight="700" font-family="Noto Sans SC, sans-serif" letter-spacing="2">TAGS &amp; VOICE-SEED IDENTITY</text>
+    <rect x="0" y="28" width="132" height="36" rx="18" fill="#F1B66E" fill-opacity="0.16" stroke="#F1B66E" stroke-opacity="0.62"/><text x="66" y="51" text-anchor="middle" fill="#FFD69A" font-size="13" font-weight="600" font-family="Noto Sans SC, sans-serif">想被听见</text>
+    <rect x="144" y="28" width="132" height="36" rx="18" fill="#78D7C2" fill-opacity="0.12" stroke="#78D7C2" stroke-opacity="0.48"/><text x="210" y="51" text-anchor="middle" fill="#A7E8DA" font-size="13" font-weight="600" font-family="Noto Sans SC, sans-serif">有点疲惫</text>
+    <g transform="translate(344 16)">
+      <path d="M38 7 C57 10 70 25 66 43 C62 60 47 70 30 65 C13 60 4 43 10 27 C15 14 25 7 38 7Z" fill="#F1B66E" fill-opacity="0.16" stroke="#F1B66E"/>
+      <path d="M26 27 C35 17 51 22 53 34 C55 46 42 54 32 49 C23 45 20 34 26 27Z" fill="#F1B66E" fill-opacity="0.28"/>
+      <text x="84" y="32" fill="#F4F1E8" font-size="14" font-weight="600" font-family="Noto Sans SC, sans-serif">雾岸</text><text x="84" y="53" fill="#869B94" font-size="12" font-family="Noto Sans SC, sans-serif">真人 · 本轮临时身份</text>
+    </g>
+    <g transform="translate(674 16)">
+      <circle cx="38" cy="38" r="31" fill="#78D7C2" fill-opacity="0.08" stroke="#78D7C2"/><circle cx="38" cy="38" r="21" fill="none" stroke="#78D7C2" stroke-dasharray="4 4"/><circle cx="38" cy="38" r="9" fill="#78D7C2" fill-opacity="0.38"/>
+      <text x="84" y="32" fill="#F4F1E8" font-size="14" font-weight="600" font-family="Noto Sans SC, sans-serif">回声 02</text><text x="84" y="53" fill="#78D7C2" font-size="12" font-weight="700" font-family="Noto Sans SC, sans-serif">AI 模拟用户</text>
+    </g>
+  </g>
+
+  <!-- Message samples -->
+  <g transform="translate(64 685)">
+    <text x="0" y="0" fill="#78D7C2" font-size="12" font-weight="700" font-family="Noto Sans SC, sans-serif" letter-spacing="2">MESSAGE</text>
+    <rect x="0" y="28" width="430" height="74" rx="18" fill="#18302D" stroke="#31504A"/><text x="20" y="58" fill="#869B94" font-size="11" font-family="Noto Sans SC, sans-serif">雾岸</text><text x="20" y="84" fill="#F4F1E8" font-size="15" font-family="Noto Sans SC, sans-serif">听起来你已经一个人撑了很久。</text>
+    <rect x="514" y="28" width="430" height="74" rx="18" fill="#F1B66E" fill-opacity="0.16" stroke="#F1B66E" stroke-opacity="0.55"/><text x="534" y="58" fill="#FFD69A" font-size="11" font-family="Noto Sans SC, sans-serif">我</text><text x="534" y="84" fill="#F4F1E8" font-size="15" font-family="Noto Sans SC, sans-serif">对，我只是想先把这些说出来。</text>
+    <rect x="0" y="118" width="430" height="82" rx="18" fill="#102321" stroke="#78D7C2" stroke-opacity="0.55"/><text x="20" y="148" fill="#78D7C2" font-size="11" font-weight="700" font-family="Noto Sans SC, sans-serif">AI 模拟用户 · 回声 02</text><text x="20" y="178" fill="#F4F1E8" font-size="15" font-family="Noto Sans SC, sans-serif">我会在这里听着，你可以慢慢说。</text>
+    <rect x="514" y="118" width="430" height="82" rx="18" fill="#18302D" stroke="#F09A8F"/><text x="534" y="148" fill="#F09A8F" font-size="11" font-weight="700" font-family="Noto Sans SC, sans-serif">发送失败</text><text x="534" y="178" fill="#F4F1E8" font-size="15" font-family="Noto Sans SC, sans-serif">消息没有发出</text><text x="914" y="178" text-anchor="end" fill="#F1B66E" font-size="13" font-weight="700" font-family="Noto Sans SC, sans-serif">重新发送</text>
+  </g>
+
+  <!-- Most important non-default state -->
+  <g transform="translate(1020 550)">
+    <text x="0" y="0" fill="#F09A8F" font-size="12" font-weight="700" font-family="Noto Sans SC, sans-serif" letter-spacing="2">CRITICAL NON-DEFAULT / AI ERROR</text>
+    <rect x="0" y="28" width="356" height="336" rx="24" fill="#102321" stroke="#F09A8F"/>
+    <circle cx="46" cy="70" r="13" fill="#F09A8F" fill-opacity="0.18" stroke="#F09A8F"/><text x="46" y="75" text-anchor="middle" fill="#F09A8F" font-size="14" font-weight="700" font-family="Noto Sans SC, sans-serif">!</text>
+    <text x="72" y="67" fill="#F4F1E8" font-size="16" font-weight="700" font-family="Noto Sans SC, sans-serif">情绪分析暂时停止</text>
+    <text x="28" y="112" fill="#B7C5BF" font-size="14" font-family="Noto Sans SC, sans-serif">模型调用没有成功，当前操作已停止。</text>
+    <text x="28" y="139" fill="#B7C5BF" font-size="14" font-family="Noto Sans SC, sans-serif">你的输入仍保留在当前标签页中。</text>
+    <rect x="28" y="174" width="300" height="54" rx="12" fill="#F1B66E"/><text x="178" y="208" text-anchor="middle" fill="#061514" font-size="14" font-weight="700" font-family="Noto Sans SC, sans-serif">重试情绪分析</text>
+    <rect x="28" y="240" width="300" height="54" rx="12" fill="#18302D" stroke="#52756D"/><text x="178" y="274" text-anchor="middle" fill="#F4F1E8" font-size="14" font-weight="600" font-family="Noto Sans SC, sans-serif">检查 AI 配置</text>
+    <text x="178" y="324" text-anchor="middle" fill="#869B94" font-size="13" font-family="Noto Sans SC, sans-serif">返回修改表达</text>
+  </g>
+
+  <text x="64" y="1032" fill="#52756D" font-size="12" font-family="Noto Sans SC, sans-serif">State changes use text + shape + color. Errors remain near the interrupted task and preserve safe context.</text>
+  <text x="1376" y="1032" text-anchor="end" fill="#52756D" font-size="12" font-family="Noto Sans SC, sans-serif">Component system / v1</text>
+</svg>

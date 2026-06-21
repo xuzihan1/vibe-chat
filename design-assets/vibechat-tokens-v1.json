@@ -1,0 +1,75 @@
+{
+  "meta": {
+    "name": "VibeChat Emotional Tides",
+    "version": "v1-style-tile",
+    "status": "awaiting-approval",
+    "primarySystem": "Material 3 behavior, VibeChat custom appearance"
+  },
+  "color": {
+    "canvas": "#061514",
+    "canvasDeep": "#03100F",
+    "surface": "#102321",
+    "surfaceElevated": "#18302D",
+    "surfaceCalm": "#24312E",
+    "textPrimary": "#F4F1E8",
+    "textSecondary": "#B7C5BF",
+    "textMuted": "#869B94",
+    "border": "#31504A",
+    "borderStrong": "#52756D",
+    "accentAmber": "#F1B66E",
+    "resonanceTeal": "#78D7C2",
+    "accentCoral": "#E78F78",
+    "focus": "#FFD69A",
+    "success": "#83C99E",
+    "warning": "#E6B968",
+    "error": "#F09A8F",
+    "info": "#7FC2D7"
+  },
+  "type": {
+    "displayFamily": "Noto Serif SC, Source Han Serif SC, serif",
+    "bodyFamily": "Noto Sans SC, Source Han Sans SC, sans-serif",
+    "displayXL": { "size": 52, "lineHeight": 1.2, "weight": 500 },
+    "displayL": { "size": 36, "lineHeight": 1.28, "weight": 500 },
+    "title": { "size": 24, "lineHeight": 1.4, "weight": 500 },
+    "bodyL": { "size": 18, "lineHeight": 1.7, "weight": 400 },
+    "body": { "size": 16, "lineHeight": 1.65, "weight": 400 },
+    "label": { "size": 14, "lineHeight": 1.45, "weight": 600 },
+    "caption": { "size": 12, "lineHeight": 1.5, "weight": 500 }
+  },
+  "space": {
+    "unit": 4,
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24,
+    "2xl": 32,
+    "3xl": 48,
+    "4xl": 64,
+    "5xl": 96,
+    "sectionGap": 40,
+    "majorGap": 56
+  },
+  "shape": {
+    "controlRadius": 12,
+    "surfaceRadius": 20,
+    "featureRadius": 28,
+    "round": 999,
+    "borderWidth": 1,
+    "focusWidth": 3
+  },
+  "elevation": {
+    "surface": "0 16px 48px rgba(0, 0, 0, 0.28)",
+    "focus": "0 0 0 3px rgba(255, 214, 154, 0.42)",
+    "glowAmber": "0 0 36px rgba(241, 182, 110, 0.22)",
+    "glowTeal": "0 0 36px rgba(120, 215, 194, 0.20)"
+  },
+  "motion": {
+    "feedbackMs": 140,
+    "transitionMs": 280,
+    "spatialMs": 560,
+    "environmentMs": 18000,
+    "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "reducedMotion": "Remove continuous drift, parallax, and trajectory motion; retain opacity and static state changes under 160ms."
+  }
+}

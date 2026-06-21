@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03100F"/>
+      <stop offset="0.5" stop-color="#061514"/>
+      <stop offset="1" stop-color="#102321"/>
+    </linearGradient>
+    <linearGradient id="amberPath" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#E78F78" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#F1B66E" stop-opacity="0.74"/>
+      <stop offset="1" stop-color="#F1B66E" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="tealPath" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#78D7C2" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#78D7C2" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#78D7C2" stop-opacity="0.1"/>
+    </linearGradient>
+    <radialGradient id="field">
+      <stop offset="0" stop-color="#F1B66E" stop-opacity="0.22"/>
+      <stop offset="0.38" stop-color="#78D7C2" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#061514" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+    <filter id="smallGlow"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+
+  <rect width="1440" height="1024" fill="url(#bg)"/>
+  <ellipse cx="720" cy="478" rx="510" ry="400" fill="url(#field)"/>
+  <path d="M0 350 C220 205 390 270 560 380 C630 426 670 422 720 392" fill="none" stroke="url(#amberPath)" stroke-width="88" opacity="0.13"/>
+  <path d="M1440 350 C1220 205 1050 270 880 380 C810 426 770 422 720 392" fill="none" stroke="url(#tealPath)" stroke-width="88" opacity="0.13"/>
+  <path d="M0 780 C250 870 470 780 612 698" fill="none" stroke="url(#amberPath)" stroke-width="60" opacity="0.08"/>
+  <path d="M1440 780 C1190 870 970 780 828 698" fill="none" stroke="url(#tealPath)" stroke-width="60" opacity="0.08"/>
+
+  <!-- Top bar -->
+  <text x="64" y="62" fill="#F4F1E8" font-size="20" font-weight="600" font-family="Noto Sans SC, sans-serif" letter-spacing="2">VIBECHAT</text>
+  <circle cx="1154" cy="53" r="6" fill="#83C99E"/>
+  <text x="1170" y="59" fill="#B7C5BF" font-size="13" font-family="Noto Sans SC, sans-serif">AI 已连接</text>
+  <text x="1376" y="59" text-anchor="end" fill="#869B94" font-size="13" font-family="Noto Sans SC, sans-serif">临时匿名会话</text>
+
+  <!-- Center progress -->
+  <g transform="translate(507 90)">
+    <line x1="20" y1="18" x2="406" y2="18" stroke="#31504A" stroke-width="2"/>
+    <line x1="20" y1="18" x2="151" y2="18" stroke="#F1B66E" stroke-width="2"/>
+    <circle cx="20" cy="18" r="9" fill="#F1B66E"/>
+    <circle cx="151" cy="18" r="10" fill="#061514" stroke="#FFD69A" stroke-width="3"/>
+    <circle cx="279" cy="18" r="8" fill="#102321" stroke="#52756D"/>
+    <circle cx="406" cy="18" r="8" fill="#102321" stroke="#52756D"/>
+    <text x="20" y="48" text-anchor="middle" fill="#B7C5BF" font-size="12" font-family="Noto Sans SC, sans-serif">表达</text>
+    <text x="151" y="48" text-anchor="middle" fill="#F4F1E8" font-size="12" font-weight="700" font-family="Noto Sans SC, sans-serif">理解</text>
+    <text x="279" y="48" text-anchor="middle" fill="#869B94" font-size="12" font-family="Noto Sans SC, sans-serif">匹配</text>
+    <text x="406" y="48" text-anchor="middle" fill="#869B94" font-size="12" font-family="Noto Sans SC, sans-serif">对话</text>
+  </g>
+
+  <!-- Emotional field above center surface -->
+  <g transform="translate(720 224)">
+    <circle r="88" fill="none" stroke="#31504A"/>
+    <circle r="66" fill="none" stroke="#52756D" stroke-opacity="0.65"/>
+    <circle r="43" fill="#F1B66E" fill-opacity="0.06" stroke="#F1B66E" stroke-opacity="0.55"/>
+    <path d="M-185 0 C-128 -32 -82 -25 -42 -2" fill="none" stroke="url(#amberPath)" stroke-width="5" filter="url(#smallGlow)"/>
+    <path d="M185 0 C128 -32 82 -25 42 -2" fill="none" stroke="url(#tealPath)" stroke-width="5" filter="url(#smallGlow)"/>
+    <circle r="17" fill="#F1B66E" fill-opacity="0.34" stroke="#FFD69A"/>
+  </g>
+
+  <!-- Center reading surface -->
+  <rect x="390" y="310" width="660" height="626" rx="28" fill="#102321" fill-opacity="0.96" stroke="#31504A"/>
+  <text x="720" y="356" text-anchor="middle" fill="#78D7C2" font-size="12" font-weight="700" font-family="Noto Sans SC, sans-serif" letter-spacing="2">已选择 · 匹配单人</text>
+  <text x="720" y="410" text-anchor="middle" fill="#F4F1E8" font-size="31" font-weight="500" font-family="Noto Serif SC, serif">我们听见的是：</text>
+  <text x="720" y="455" text-anchor="middle" fill="#F4F1E8" font-size="31" font-weight="500" font-family="Noto Serif SC, serif">你已经撑了一阵子，也想有人在。</text>
+
+  <!-- tags -->
+  <g transform="translate(481 485)">
+    <rect width="132" height="36" rx="18" fill="#F1B66E" fill-opacity="0.16" stroke="#F1B66E" stroke-opacity="0.62"/>
+    <text x="66" y="23" text-anchor="middle" fill="#FFD69A" font-size="13" font-weight="600" font-family="Noto Sans SC, sans-serif">想被听见</text>
+    <rect x="144" width="132" height="36" rx="18" fill="#78D7C2" fill-opacity="0.12" stroke="#78D7C2" stroke-opacity="0.48"/>
+    <text x="210" y="23" text-anchor="middle" fill="#A7E8DA" font-size="13" font-weight="600" font-family="Noto Sans SC, sans-serif">有点疲惫</text>
+    <rect x="288" width="156" height="36" rx="18" fill="#E78F78" fill-opacity="0.12" stroke="#E78F78" stroke-opacity="0.48"/>
+    <text x="366" y="23" text-anchor="middle" fill="#F6B7A6" font-size="13" font-weight="600" font-family="Noto Sans SC, sans-serif">需要缓一缓</text>
+  </g>
+
+  <!-- explanation -->
+  <rect x="438" y="550" width="564" height="142" rx="20" fill="#18302D" stroke="#31504A"/>
+  <text x="466" y="582" fill="#869B94" font-size="12" font-weight="700" font-family="Noto Sans SC, sans-serif" letter-spacing="1.5">此刻的理解</text>
+  <text x="466" y="616" fill="#F4F1E8" font-size="16" font-family="Noto Sans SC, sans-serif">这段表达里有明显的疲惫，也有希望被理解的需要。</text>
+  <text x="466" y="644" fill="#B7C5BF" font-size="15" font-family="Noto Sans SC, sans-serif">更适合先被听见，再慢慢聊，不急着寻找解决办法。</text>
+  <text x="466" y="674" fill="#F1B66E" font-size="13" font-weight="700" font-family="Noto Sans SC, sans-serif">情绪强度 · 较强 4/5</text>
+  <text x="974" y="674" text-anchor="end" fill="#78D7C2" font-size="13" font-weight="700" font-family="Noto Sans SC, sans-serif">查看理解依据 ↓</text>
+
+  <!-- optional capacity -->
+  <text x="720" y="735" text-anchor="middle" fill="#F4F1E8" font-size="16" font-weight="600" font-family="Noto Sans SC, sans-serif">此刻，你还有余力听听对方吗？</text>
+  <text x="720" y="760" text-anchor="middle" fill="#869B94" font-size="13" font-family="Noto Sans SC, sans-serif">可跳过；未选择不会被视为愿意承载他人</text>
+  <g transform="translate(453 780)">
+    <rect width="122" height="42" rx="12" fill="#18302D" stroke="#52756D"/>
+    <text x="61" y="27" text-anchor="middle" fill="#B7C5BF" font-size="13" font-family="Noto Sans SC, sans-serif">没有余力</text>
+    <rect x="132" width="122" height="42" rx="12" fill="#18302D" stroke="#52756D"/>
+    <text x="193" y="27" text-anchor="middle" fill="#B7C5BF" font-size="13" font-family="Noto Sans SC, sans-serif">一点点</text>
+    <rect x="264" width="122" height="42" rx="12" fill="#18302D" stroke="#52756D"/>
+    <text x="325" y="27" text-anchor="middle" fill="#B7C5BF" font-size="13" font-family="Noto Sans SC, sans-serif">可以互相聊</text>
+    <rect x="396" width="122" height="42" rx="12" fill="#102321" stroke="#31504A"/>
+    <text x="457" y="27" text-anchor="middle" fill="#869B94" font-size="13" font-family="Noto Sans SC, sans-serif">跳过</text>
+  </g>
+
+  <!-- actions -->
+  <rect x="438" y="846" width="268" height="56" rx="12" fill="#F1B66E"/>
+  <text x="572" y="881" text-anchor="middle" fill="#061514" font-size="15" font-weight="700" font-family="Noto Sans SC, sans-serif">立即匹配单人</text>
+  <rect x="718" y="846" width="284" height="56" rx="12" fill="#18302D" stroke="#52756D"/>
+  <text x="860" y="881" text-anchor="middle" fill="#F4F1E8" font-size="15" font-weight="600" font-family="Noto Sans SC, sans-serif">让 AI 再了解我</text>
+  <text x="720" y="925" text-anchor="middle" fill="#869B94" font-size="13" font-family="Noto Sans SC, sans-serif">重新表达</text>
+
+  <!-- Footer truth -->
+  <text x="64" y="977" fill="#52756D" font-size="12" font-family="Noto Sans SC, sans-serif">当前标签页内临时保留 · 不向匹配对象展示原文 · 关闭标签页后清除</text>
+  <text x="1376" y="977" text-anchor="end" fill="#52756D" font-size="12" font-family="Noto Sans SC, sans-serif">UI-002 / Desktop 1440 / Default</text>
+</svg>

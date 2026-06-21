@@ -1,0 +1,4 @@
+interface:
+  display_name: "Release Builder"
+  short_description: "Build, audit, verify, and release artifacts"
+  default_prompt: "Use $release-builder to build, audit, verify, and release this project safely."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Main Controller"
+  short_description: "Route goals, skills, reviews, and project state"
+  default_prompt: "Use $main-controller to identify project state, route the request, dispatch goals, and merge results."

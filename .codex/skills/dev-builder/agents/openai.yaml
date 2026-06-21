@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dev Builder"
+  short_description: "Implement and validate planned code changes"
+  default_prompt: "Use $dev-builder to implement the current Goal or DEV-PLAN phase with validation evidence."

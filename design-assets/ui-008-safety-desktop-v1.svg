@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1120" viewBox="0 0 1440 1120">
+  <defs><linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#18211F"/><stop offset=".55" stop-color="#24312E"/><stop offset="1" stop-color="#1A2422"/></linearGradient></defs>
+  <rect width="1440" height="1120" fill="url(#sbg)"/>
+  <text x="64" y="62" fill="#F4F1E8" font-size="20" font-weight="700" font-family="Noto Sans SC, sans-serif" letter-spacing="2">VIBECHAT</text><text x="1376" y="59" text-anchor="end" fill="#B7C5BF" font-size="13" font-family="Noto Sans SC, sans-serif">安全提示</text>
+  <circle cx="720" cy="224" r="62" fill="#F1B66E" fill-opacity=".1" stroke="#F1B66E"/><path d="M720 194 V230" stroke="#FFD69A" stroke-width="4" stroke-linecap="round"/><circle cx="720" cy="248" r="3" fill="#FFD69A"/>
+  <text x="720" y="342" text-anchor="middle" fill="#F4F1E8" font-size="36" font-family="Noto Serif SC, serif">现在先不要进入真人匹配。</text>
+  <text x="720" y="392" text-anchor="middle" fill="#F4F1E8" font-size="17" font-family="Noto Sans SC, sans-serif">你刚才的表达里出现了需要立即认真对待的危险信号。</text>
+  <text x="720" y="426" text-anchor="middle" fill="#B7C5BF" font-size="15" font-family="Noto Sans SC, sans-serif">VibeChat 不能诊断或提供紧急救援；请优先联系现实中的帮助。</text>
+  <rect x="390" y="492" width="660" height="452" rx="28" fill="#2A3734" stroke="#52756D"/>
+  <text x="438" y="544" fill="#F4F1E8" font-size="18" font-weight="700" font-family="Noto Sans SC, sans-serif">现在可以做的事</text>
+  <rect x="438" y="582" width="564" height="74" rx="16" fill="#F1B66E"/><text x="466" y="613" fill="#061514" font-size="15" font-weight="700" font-family="Noto Sans SC, sans-serif">联系一个你信任的人</text><text x="466" y="637" fill="#31504A" font-size="13" font-family="Noto Sans SC, sans-serif">告诉对方你现在需要有人陪着</text><text x="974" y="624" text-anchor="end" fill="#061514" font-size="18" font-family="Noto Sans SC, sans-serif">→</text>
+  <rect x="438" y="674" width="564" height="74" rx="16" fill="#34433F" stroke="#80948E"/><text x="466" y="705" fill="#F4F1E8" font-size="15" font-weight="700" font-family="Noto Sans SC, sans-serif">联系你所在地的紧急服务</text><text x="466" y="729" fill="#B7C5BF" font-size="13" font-family="Noto Sans SC, sans-serif">如果你或他人正处于立即危险中，请现在联系</text><text x="974" y="716" text-anchor="end" fill="#F4F1E8" font-size="18" font-family="Noto Sans SC, sans-serif">→</text>
+  <rect x="438" y="766" width="564" height="74" rx="16" fill="#34433F" stroke="#78D7C2" stroke-opacity=".6"/><text x="466" y="797" fill="#A7E8DA" font-size="15" font-weight="700" font-family="Noto Sans SC, sans-serif">进入 AI 陪伴</text><text x="466" y="821" fill="#B7C5BF" font-size="13" font-family="Noto Sans SC, sans-serif">仅作为等待现实帮助时的过渡，不是真人救援</text><text x="974" y="808" text-anchor="end" fill="#A7E8DA" font-size="18" font-family="Noto Sans SC, sans-serif">→</text>
+  <text x="720" y="890" text-anchor="middle" fill="#B7C5BF" font-size="13" font-family="Noto Sans SC, sans-serif">离开 VibeChat</text>
+  <text x="720" y="1005" text-anchor="middle" fill="#B7C5BF" font-size="13" font-family="Noto Sans SC, sans-serif">页面保持静止，不使用警报动画；不会替你拨号或发送外部消息</text>
+  <text x="1376" y="1080" text-anchor="end" fill="#80948E" font-size="12" font-family="Noto Sans SC, sans-serif">UI-008 / Safety restriction / Desktop</text>
+</svg>

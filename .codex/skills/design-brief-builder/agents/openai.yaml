@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Brief Builder"
+  short_description: "Grill visual preferences into a confirmed design direction"
+  default_prompt: "Use $design-brief-builder to grill me one visual decision at a time until my design direction is fully confirmed."

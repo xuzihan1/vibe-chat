@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quality Gates"
+  short_description: "Deterministic validation gates for completion"
+  default_prompt: "Use $quality-gates to decide whether this event should allow, warn, or block."

@@ -1,0 +1,22 @@
+[project]
+name = "vibechat-backend"
+version = "0.1.0"
+description = "VibeChat FastAPI boundary and Phase 1 runtime probes"
+requires-python = ">=3.12"
+dependencies = [
+  "fastapi==0.138.0",
+  "httpx==0.28.1",
+  "pydantic==2.13.4",
+  "uvicorn[standard]==0.49.0",
+]
+
+[dependency-groups]
+dev = [
+  "pytest==9.1.1",
+]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+pythonpath = ["."]
+

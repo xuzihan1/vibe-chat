@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design Maker"
+  short_description: "Build high-fidelity prototypes through continuous approval"
+  default_prompt: "Use $design-maker to create the prototype through visible design checkpoints, asking me to confirm one style decision at a time."

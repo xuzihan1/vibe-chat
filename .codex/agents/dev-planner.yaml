@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dev Planner"
+  short_description: "Plan dependency-ordered, testable development phases"
+  default_prompt: "Use $dev-planner to create or update a dependency-ordered DEV-PLAN.md."

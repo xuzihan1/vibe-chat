@@ -1,0 +1,7 @@
+interface:
+  display_name: "Architecture Builder"
+  short_description: "Design minimal, explicit system boundaries and contracts"
+  default_prompt: "Use $architecture-builder to define system boundaries, data flows, interfaces, and architecture decisions for this project."
+
+policy:
+  allow_implicit_invocation: true

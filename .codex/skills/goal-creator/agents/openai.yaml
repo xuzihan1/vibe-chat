@@ -1,0 +1,4 @@
+interface:
+  display_name: "Goal Creator"
+  short_description: "Create executable, verifiable task goals"
+  default_prompt: "Use $goal-creator to turn this request and project context into an executable, verifiable goal."

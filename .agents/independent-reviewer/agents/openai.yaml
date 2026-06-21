@@ -1,0 +1,4 @@
+interface:
+  display_name: "Independent Reviewer"
+  short_description: "Clean-context PASS, FAIL, or BLOCKED review"
+  default_prompt: "Use $independent-reviewer to independently verify this deliverable against the goal and evidence."
